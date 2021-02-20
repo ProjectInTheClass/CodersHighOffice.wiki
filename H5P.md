@@ -4,7 +4,9 @@ H5P 컨텐츠 설치 방법
 <img width="1680" alt="스크린샷 2021-02-20 오후 4 04 19" src="https://user-images.githubusercontent.com/45617104/108587154-6367cb00-7395-11eb-8a80-34d78f7d74df.png">
 
 
-2. 자료 형식들 중 데이터베이스를 체크하고, 추가를 누릅니다.
+2. 내용 중, 플러그인 박스 안에 [추가 모듈 추가]를 눌러주세요
+<img width="949" alt="스크린샷 2021-02-20 오후 4 19 16" src="https://user-images.githubusercontent.com/45617104/108587523-68c61500-7397-11eb-95a4-fe08e43ee232.png">
+
 
 H5P 관련 공식 문서 : https://docs.moodle.org/310/en/H5P
 
