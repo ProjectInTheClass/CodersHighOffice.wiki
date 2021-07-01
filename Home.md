@@ -11,6 +11,8 @@ Welcome to the CodersHighOffice wiki!
 
 [[CodersHigh Prototype Teacher Manual]]
 
+[퀴즈](퀴즈)
+
 [[무들 운영 메뉴얼]]
 
 [[Apple School Manager]]
