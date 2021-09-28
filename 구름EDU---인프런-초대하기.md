@@ -1,5 +1,9 @@
 ## 구름EDU 수강생 초대하기
 구름EDU : https://edu.goorm.io/  
+인프런 : https://www.inflearn.com/
+
+iOS과정 10기, 프로토타이퍼 3기 과정부터 인프런으로 초대할 예정입니다.
+
 1. 교육교육 - edu@lingostar.co.kr 계정으로 구글 로그인  
 <img width="600" src="https://user-images.githubusercontent.com/46514182/110198495-4d2e3480-7e96-11eb-81c6-bc303d226f61.png"></br>
   
