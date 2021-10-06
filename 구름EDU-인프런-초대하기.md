@@ -6,7 +6,7 @@ iOS과정 10기, 프로토타이퍼 3기 과정부터 인프런으로 초대할 
 
 Intro App Dev만 초대 -> 다 들으면 Part1 초대 -> Part1을 다 들으면 Part2 초대
 
-1. 교육교육 - edu@lingostar.co.kr 계정으로 구글 로그인 (pw: Codershigh@)21)
+1. 교육교육 - edu@lingostar.co.kr 계정으로 구글 로그인
 <img width="600" src="https://user-images.githubusercontent.com/46514182/110198495-4d2e3480-7e96-11eb-81c6-bc303d226f61.png"></br>
   
 2. 로그인 후 강좌관리로 이동  
