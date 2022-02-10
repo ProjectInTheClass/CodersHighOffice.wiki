@@ -12,4 +12,6 @@ Welcome to the CodersHighOffice wiki!
 
 [[무들 운영 메뉴얼]]
 
+[[게더 운영 메뉴얼]]
+
 [[Apple School Manager]]
