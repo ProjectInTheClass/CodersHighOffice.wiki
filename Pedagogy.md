@@ -54,3 +54,4 @@
 ## 좋은 질문하기
 
 [9 Coaching questions to preview & prepare for goal-setting](https://www.thecoachingtoolscompany.com/annual-exercise-part-2-prepare-for-goal-setting-9-coaching-questions/)
+[16 Powerful Questions Coaches Ask Their Clients To Help Achieve Their Goals](https://www.forbes.com/sites/forbescoachescouncil/2018/06/21/16-powerful-questions-coaches-ask-their-clients-to-help-achieve-their-goals/?sh=16e34f3a65e0)
